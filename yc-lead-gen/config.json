@@ -1,0 +1,86 @@
+{
+  "company": {
+    "name": "Ktrix Solutions Pvt. Ltd.",
+    "tagline": "Your India-based software, AI and automation partner for fast-moving startups.",
+    "services": [
+      "Full-stack software development",
+      "AI / ML & generative-AI development (agents, RAG, LLM integrations)",
+      "Business process & workflow automation",
+      "Dedicated offshore dev teams (hiring + management handled by us)"
+    ],
+    "value_props": [
+      "Set up a senior, fully-managed India-based team in 2-4 weeks",
+      "Cut development & operational costs by up to 50-60% vs US/EU rates",
+      "We handle hiring, onboarding, retention and day-to-day management for you",
+      "Ship faster with a team that scales up or down as your roadmap grows"
+    ],
+    "website": "https://ktrixsolutions.com/",
+    "contact_email": "director@ktrixsolutions.com",
+    "phone": "+91 94838 71101",
+    "whatsapp": "919483871101",
+    "address": "Mangalore, Karnataka, India",
+    "sender_name": "Ktrix Solutions Team",
+    "logo": ""
+  },
+  "source": {
+    "list_url": "",
+    "cache_file": "data/companies_all.json"
+  },
+  "targeting": {
+    "max_companies": 100,
+    "statuses": ["Active"],
+    "include": [],
+    "min_need_score": 0.5,
+    "decision_roles": [
+      "CEO", "Chief Executive Officer", "CTO", "Chief Technology Officer",
+      "CFO", "Chief Financial Officer", "COO", "Chief Operating Officer",
+      "CMO", "Chief Marketing Officer", "CISO", "Chief Information Security Officer",
+      "CPO", "Chief Product Officer", "CRO", "Chief Revenue Officer",
+      "Chief", "President", "Chairman", "Chairwoman", "Founder",
+      "Co-Founder", "Co-founder", "Cofounder", "Managing Director",
+      "Head of Engineering", "Director of Engineering", "VP Engineering",
+      "VP of Engineering", "Vice President of Engineering", "Head of Product",
+      "Head of Technology", "Leadership", "Executive"
+    ],
+    "need_signals": [
+      "software engineer", "full-stack", "backend engineer", "frontend engineer",
+      "ai engineer", "machine learning", "ml engineer", "ai/ml", "llm", "rag",
+      "automation engineer", "workflow automation", "devops", "platform engineer",
+      "we are hiring", "we're hiring", "open roles", "open positions", "join our team",
+      "engineering team", "engineering org", "growing team", "hiring engineers",
+      "we are building", "we're building", "we build", "building a platform",
+      "scaling", "scale", "ship fast", "shipping", "development", "automation",
+      "cloud infrastructure", "software development", "product engineering",
+      "data engineering", "infrastructure engineer"
+    ],
+    "need_pages": ["", "about", "product", "features", "careers", "jobs", "hiring", "company", "team", "leadership"]
+  },
+  "email_finder": {
+    "enabled": true,
+    "api_key": "",
+    "max_searches": 100,
+    "verify_with_hunter": false
+  },
+  "output": {
+    "leads_csv": "output/leads.csv",
+    "mails_dir": "output/mails",
+    "report": "output/report.md"
+  },
+  "mailing": {
+    "smtp": {
+      "host": "smtp.hostinger.com",
+      "port": 587,
+      "auth": "password",
+      "credentials_file": "output/smtp_credentials.json"
+    },
+    "imap": {
+      "host": "imap.hostinger.com",
+      "port": 993
+    },
+    "save_sent": true,
+    "delay_seconds": 25,
+    "jitter_seconds": 15,
+    "sender_name": "Ktrix Solutions Team",
+    "sender_email": "partnerships@ktrixsolutions.in"
+  }
+}

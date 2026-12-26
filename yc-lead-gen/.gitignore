@@ -1,0 +1,9 @@
+# Generated output (leads, mail drafts, report)
+output/
+
+# Cached company data (re-downloadable via --refresh or a source URL)
+data/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,208 @@
+%% Example CV - Ritik Ranjan
+%% Comprehensive overview of all competencies, experience, and achievements.
+%% Use as a master reference when tailoring role-specific CVs.
+%%
+%% Populated from Ritik_Ranjan_Resume.pdf.
+%% Compile with: lualatex main_example.tex
+%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Force the name and section headings to render in moderncv blue (color1).
+% Default banking leaves them black: moderncvstylebanking.sty's \colorlet
+% copies (not aliases) the pre-scheme accent colour, so the name colours are
+% frozen before \moderncvcolor runs. Re-let them after. \namefont is the hook
+% every name-style macro routes through, so this also works on moderncv 2.3.1
+% (Debian/Ubuntu apt), which has no \firstnamestyle/\lastnamestyle at all.
+\renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+% moderncv loads hyperref itself in an \AtEndPreamble hook, so \hypersetup
+% must go in an \AtEndPreamble of our own: on moderncv < 2.4 a top-level
+% \usepackage{hyperref} clashes with the class's own
+% \RequirePackage[unicode]{hyperref}. From 2.4.0 the class passes its options
+% through \PassOptionsToPackage instead, which is what removes that clash.
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Ritik Ranjan - CV},
+    % Keep pdfpagemode=UseNone: this block runs after moderncv's own
+    % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
+    % value here would win and open every CV in fullscreen presentation mode.
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.80]{geometry}
+\usepackage{import}
+
+% personal data
+\name{Ritik}{Ranjan}
+% If you have no address to list, DELETE this whole line. \address{}{}{} fails
+% with "There's no line here to end" on every moderncv version.
+\address{Bangalore, Karnataka, India}{}{}
+\phone[mobile]{+91 9977341015}
+\email{ritikranjan2024@gmail.com}
+\extrainfo{\href{https://linkedin.com/in/ritik-ranjan-42b27b1b7}{LinkedIn}, \href{https://github.com/Ritik1907}{GitHub}}
+
+\begin{document}
+
+\makecvtitle
+
+% ============================================================
+%     PROFILE STATEMENT
+% ============================================================
+
+\vspace{6pt}
+\small{Applied AI Engineer with 2+ years of experience designing, building, and evaluating production-grade Generative AI and Agentic RAG systems for enterprise use cases. Hands-on with LLMs (GPT-4, Claude, Gemini, DeepSeek) across retrieval, prompt engineering, and systematic evaluation; builds APIs and microservices in Python/FastAPI on Azure OpenAI and Google Cloud Run. Ships end-to-end: agentic pipelines, MCP servers, and document-intelligence services running in production.}
+
+% ============================================================
+%     CORE COMPETENCIES
+% ============================================================
+
+\section{Core Competencies}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{Generative AI \& Agents}: LLMs (GPT-4, Claude, Gemini, DeepSeek), Agentic RAG, multi-agent systems, LangChain, LangGraph, Google ADK, MCP, A2A protocol, function/tool calling, prompt engineering (few-shot, schema-driven JSON outputs, hallucination control), LLM evaluation
+
+\item \textbf{Retrieval \& Search}: Semantic/hybrid/vector search, Qdrant, PgVector, FAISS, Azure AI Search, OpenSearch (familiar)
+
+\item \textbf{Programming \& APIs}: Python, FastAPI, Flask (familiar), C\#/.NET 8, SQL, REST API design
+
+\item \textbf{Databases}: PostgreSQL, MySQL, Redis/Valkey, SQLite
+
+\item \textbf{Cloud, LLMOps \& Observability}: Azure OpenAI, Azure Cognitive Services, Google Cloud Run, Docker, structured logging (Serilog), resilience patterns (Polly), Celery
+
+\end{itemize}
+
+% ============================================================
+%     PROFESSIONAL EXPERIENCE
+% ============================================================
+
+\section{Professional Experience}
+\vspace{3pt}
+\begin{itemize}
+
+\item{\cventry{Aug 2024 -- Present}{Jr.\ Software Developer (AI/ML)}{EGDK India Pvt Ltd (EG A/S)}{Mangalore, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Design and build production Agentic RAG systems using Python, LangChain, Qdrant, PostgreSQL/PgVector, and Azure OpenAI --- combining semantic, hybrid, and vector search with citation-backed response generation across enterprise documents.}
+    \item {Run structured LLM evaluations across 8 providers (GPT-4, Claude, Gemini, DeepSeek, and others), scoring accuracy, latency, cost, and hallucination rate to guide model selection for production workloads.}
+    \item {Apply prompt engineering techniques --- few-shot prompting, structured/schema-driven JSON outputs, hallucination mitigation --- across all GenAI services for reliable, machine-parseable responses.}
+    \item {Built an AI Search platform on Azure AI Search combining semantic, hybrid, and vector search to improve retrieval across enterprise quality-management records.}
+    \item {Built an MCP server in C\#/.NET 8 resolving natural-language work-order requests into Microsoft Dynamics 365 entities, with Azure AD authentication, Redis caching, and human-in-the-loop approval.}
+    \item {Implemented a four-agent pipeline (Researcher, Validator, Content Builder, Orchestrator) using Google ADK and the A2A protocol with Pydantic quality gates, deployed on Google Cloud Run.}
+    \item {Developed FastAPI microservices for OCR, summarization, translation, and document classification on Azure Cognitive Services, each exposed as a standalone REST API.}
+\end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{Aug 2023 -- Jan 2024}{Research Intern}{NIT Surathkal (NITK)}{Karnataka, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Designed a Quantum Key Distribution (QKD)-integrated blockchain system for IoT supply-chain authentication under Dr.\ Kiran M.\ (Asst.\ Prof., IT Dept.).}
+    \item {Research published as peer-reviewed paper in an Elsevier IoT journal.}
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     SELECTED PROJECTS
+% ============================================================
+
+\section{Selected Projects}
+\vspace{3pt}
+\begin{itemize}
+
+\item{\cventry{}{Enterprise AI Copilot for Field Service}{Python · FastAPI · Azure OpenAI · PostgreSQL · PgVector · Azure Blob Storage}{}{}{\vspace{1pt}
+RAG-based copilot answering field-technician maintenance questions from work orders, asset history, manuals, inspection reports, and uploaded images; hybrid retrieval pipeline (semantic + vector + metadata filtering) with citation-backed, auditable answers served through low-latency conversational APIs.
+}}
+
+\vspace{3pt}
+
+\item{\cventry{}{HRM --- RAG-based Document Intelligence \& Q\&A}{Python · LangChain · Qdrant · SentenceTransformers · Celery · Valkey · PostgreSQL · FastAPI}{}{}{\vspace{1pt}
+Citation-backed Q\&A across PDF, DOCX, JSON, CSV, and Markdown documents using SentenceTransformer embeddings and GPT-4, with asynchronous ingestion via Celery and Valkey.
+}}
+
+\vspace{3pt}
+
+\item{\cventry{}{AI Search for Landax}{Azure AI Search · Azure OpenAI · Python · REST APIs}{}{}{\vspace{1pt}
+Replaced keyword-only search with semantic + vector ranking across work orders, inspection reports, and asset records for 10,000+ users, using Azure OpenAI embeddings and a custom indexing pipeline.
+}}
+
+\end{itemize}
+
+% ============================================================
+%     EDUCATION
+% ============================================================
+
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+
+\item{\cventry{2020 -- 2024}{B.E., Computer Science \& Engineering}{Srinivas Institute of Technology, Mangalore (VTU)}{Karnataka, India}{}{\vspace{1pt}
+CGPA: 7.4. Final-year research internship at NIT Surathkal (QKD + blockchain for IoT authentication).
+}}
+
+\end{itemize}
+
+% ============================================================
+%     CERTIFICATIONS
+% ============================================================
+
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item {Microsoft Certified: Azure Fundamentals (AZ-900) \& Azure AI Fundamentals (AI-900)}
+\item {Google Cloud: Preparing for Associate Cloud Engineer (Coursera)}
+\item {Data Visualization with Python (Coursera) · Cisco Cybersecurity Essentials}
+\end{itemize}
+
+% ============================================================
+%     PUBLICATIONS
+% ============================================================
+
+\section{Publications}
+\vspace{1pt}
+\begin{itemize}
+\item {Ritik Ranjan et al. (2024). QKD-integrated blockchain system for IoT supply-chain authentication. Elsevier IoT journal (peer-reviewed).}
+\end{itemize}
+
+% ============================================================
+%     HONORS AND AWARDS
+% ============================================================
+
+\section{Honors and Awards}
+\vspace{1pt}
+\begin{itemize}
+\item{\textbf{Top 2,000 of 57,000+} -- Google Cloud Agentic AI Day (AI-driven sustainable financial advisor using Fi-MCP).}
+\item{\textbf{South India Regional Finalist} -- GFG ``Google Cloud \& AMD Solving for India'' Hackathon.}
+\item{\textbf{Founder \& Lead, GDSC SIT} -- inaugural lead of Google Developer Student Clubs, Srinivas Institute of Technology (2023--24).}
+\end{itemize}
+
+% ============================================================
+%     LANGUAGES
+% ============================================================
+
+\section{Languages}
+\vspace{1pt}
+\begin{itemize}
+\item {English (professional working proficiency), Hindi (native).}
+\end{itemize}
+
+% ============================================================
+%     REFERENCES
+% ============================================================
+
+\section{References}
+\vspace{1pt}
+\begin{itemize}
+\item{Available upon request.}
+\end{itemize}
+
+\end{document}
